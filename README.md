@@ -23,4 +23,4 @@ Lean 4 formalisation following the structure of the LSE MA102 (*Mathematical Pro
 In the lecture notes, $n > N$ is used in the definition of sequence convergence. In the formalisation, $n \geq N$ is used instead to ensure smoother behaviour with tactics in Lean 4.
 
 ### Note on natural numbers:
-In the lecture notes, $1$ is the least natural number, whereas the standard `ℕ` type in Lean 4 takes $0$ as the least natural number. This does not significantly impact most proofs, and for theorems that depend directly on $\mathbb{N}$ (such as Bernoulli's inequality), including $0$ yields a slightly stronger result.
+In the lecture notes, $1$ is the least natural number, whereas the standard `ℕ` type in Lean 4 takes $0$ as the least natural number. This does not significantly impact most proofs, and for theorems that depend directly on $\mathbb{N}$ (such as Bernoulli's inequality), including $0$ gives a stronger result.
