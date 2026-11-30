@@ -14,6 +14,6 @@ Theorems covered:
 6. Convergent sequences are bounded
 7. Monotone convergence theorem
 8. Algebra with limits
-9. Squeeze theorem
-10.Subsequence convergence
-11.Bolzano-Weierstrass theorem
+9. Squeeze theorem 
+10.Subsequence convergence 
+11.Bolzano-Weierstrass theorem 
