@@ -2,9 +2,12 @@
 
 Lean 4 formalisation following the structure of the LSE MA102 (*Mathematical Proof and Analysis*) course. Exercises are omitted, with only definitions and theorems formalised. Proofs are generally faithful to the lecture notes, though steps left informal in the notes have been made fully rigorous for Lean.
 
-## Chapter 8: Sequences
+## Chapter 7
+1. Uniqueness of supremum
+2. Archimedean property
+3. Triangle inequality 
 
-### Theorems Covered
+## Chapter 8
 1. Uniqueness of limit
 2. Eventually equal sequences
 3. Limits preserve inequalities
@@ -16,6 +19,13 @@ Lean 4 formalisation following the structure of the LSE MA102 (*Mathematical Pro
 9. Squeeze theorem
 10. Subsequence convergence
 11. Bolzano–Weierstrass theorem
+
+## Chapter 9
+1. Continuous functions preserve convergent sequences
+2. Algebra of continuous functions
+3. Restriction of continuous function is continuous
+4. Intermediate value theorem
+5. Extreme value theorem
 
 ## Differences from the lecture notes
 
