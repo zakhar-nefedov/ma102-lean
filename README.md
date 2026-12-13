@@ -1,4 +1,4 @@
-# ma102-lean
+# ma102-lean-formalisation
 
 Lean 4 formalisation following the structure of the LSE MA102 (*Mathematical Proof and Analysis*) course. Exercises are omitted, with only definitions and theorems formalised. Proofs are generally faithful to the lecture notes, though steps left informal in the notes have been made fully rigorous for Lean.
 
